@@ -7,7 +7,7 @@ cask "later" do
   desc "Save and restore app sessions from the menu bar"
   homepage "https://github.com/LazaroZero1176/later"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Later.app"
 
